@@ -1,6 +1,6 @@
 This is the beginning of writing Development Best Practices
 
-[TOC]
+**Contents**
+[VM Dev Environments](#VM Dev Environments)
 
-# Test1
-# Test2
+# VM Dev Environments
