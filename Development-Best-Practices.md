@@ -5,8 +5,18 @@ When developing scripts, programs, applications, etc., it is important to have s
 [VM Dev Environments](#VM-Dev-Environments)
 
 # Dev Machines
-Windows 11
-Settings > Apps > Optional Features
+
+## Windows 11 Machines
+
+**Optional Configurations**
+If you are not developing Windows Applications you do not need this setting.  However, if you are, take a look at this documentation: [Enable your device for development](https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development)
+Windows 11 Settings > Privacy & Security > For Developers > Developer Mode: Toggle On
+
+
+If you plan to SSH to a SSH server on a Mac, Linux, or Windows machine hosting an SSH server, install the OpenSSH Client optional features for Windows 11.
+Windows 11 Settings > Apps > Optional Features > View Features > Add an optional feature
+Search for "SSH" and check "OpenSSH Client" and hit "Next" and click on "Install".
+
 OpenSSH Client
 
 https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-20-04/
