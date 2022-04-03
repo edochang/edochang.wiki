@@ -8,19 +8,15 @@ When developing scripts, programs, applications, etc., it is important to have s
 
 ## Windows 11 Machines
 
-**Optional Configurations**
+###Optional Configurations###
+**Developer Mode**
 If you are not developing Windows Applications you do not need this setting.  However, if you are, take a look at this documentation: [Enable your device for development](https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development)
 Windows 11 Settings > Privacy & Security > For Developers > Developer Mode: Toggle On
 
-
+**OpenSSH Client**
 If you plan to SSH to a SSH server on a Mac, Linux, or Windows machine hosting an SSH server, install the OpenSSH Client optional features for Windows 11.
 Windows 11 Settings > Apps > Optional Features > View Features > Add an optional feature
 Search for "SSH" and check "OpenSSH Client" and hit "Next" and click on "Install".
-
-OpenSSH Client
-
-https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-20-04/
-https://linuxize.com/post/how-to-set-up-ssh-keys-on-ubuntu-20-04/
 
 ## VM Dev Environments
 
@@ -30,10 +26,12 @@ Microsoft Windows 11 supports four different virtualization software options:
 3. [VirtualBox](https://www.virtualbox.org/)
 4. [Parallels](https://www.parallels.com/)
 
-Choose the right option based on your needs and cost-level.  This guide will focus mainly on open-source and 0-cost development solutions not including the cost of the development computer and its operating system.  Note that you do not need Windows 11 Pro / Enterprise to start developing on Windows 11.
+Choose the right option based on your needs and cost-level.  This guide will focus on open-source and zero-cost development solutions not including the cost of the development computer and its operating system.  Note that you do not need Windows 11 Pro / Enterprise to start developing on Windows 11.
 
 Reference: [Get a Windows 11 development environment](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 
+https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-20-04/
+https://linuxize.com/post/how-to-set-up-ssh-keys-on-ubuntu-20-04/
 
 
 Use Shared Folders in VirtualBox
